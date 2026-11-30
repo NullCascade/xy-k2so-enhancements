@@ -34,6 +34,10 @@ end
 if settings.startup['xy-adv-chem-plant-rebalance'].value and mods['Paracelsin'] then
     add_preqs('planet-discovery-paracelsin', {'kr-advanced-chemical-plant'})
 end
+if settings.startup['xy-secretas-polish'].value and mods['secretas'] then
+    -- fixes/recipe.lua puts the superior inserter into the hyper inserter recipe
+    add_preqs('hyper-inserter', {'kr-superior-inserters'})
+end
 
 if settings.startup['xy-secretas-tech-card'].value and mods['secretas'] then
     -- Lock these behind auric tech card because you need those to unlock these.
